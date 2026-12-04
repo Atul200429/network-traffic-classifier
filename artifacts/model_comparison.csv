@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,Train_time_s
+Logistic Regression,0.9502,0.8146,0.913,0.861,18.5
+Decision Tree,0.9976,0.9869,0.9994,0.9931,43.7
+Random Forest,0.9972,0.9851,0.9988,0.9919,381.8
+SVM (RBF),0.9573,0.8463,0.9129,0.8784,7.7
