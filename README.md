@@ -4,7 +4,12 @@ A machine-learning system that analyses network-flow records and classifies them
 
 > B.Tech CSE project, College of Smart Computing, COER University, Roorkee (September 2026)
 
-**Live demo:** https://network-traffic-classifier-ffismxpbglsx8zqkseylpd.streamlit.app/
+**Live demo**
+- 🌐 Web app (React): https://flow-sentinel-studio.lovable.app/
+- 📊 Streamlit app: https://network-traffic-classifier-ffismxpbglsx8zqkseylpd.streamlit.app/
+- ⚙️ API docs (FastAPI): https://network-traffic-classifier-8uoe.onrender.com/docs
+
+> The API runs on a free tier and sleeps after inactivity, so the first request can take up to a minute.
 
 ---
 
@@ -120,6 +125,8 @@ Packet-length statistics (variance, mean, max/min of forward and backward packet
 ```
 network-traffic-classifier/
 ├── app.py                  # Streamlit web app
+├── api.py                  # FastAPI backend (/predict, /predict-csv, /metrics ...)
+├── requirements-api.txt    # Dependencies for the API (pinned for Render)
 ├── requirements.txt        # Python dependencies
 ├── README.md
 ├── notebooks/
@@ -146,6 +153,11 @@ pip install -r requirements.txt
 
 # 3. Start the app
 streamlit run app.py
+
+# Run the API locally
+pip install -r requirements-api.txt
+uvicorn api:app --reload
+# then open http://127.0.0.1:8000/docs
 ```
 
 Open the local URL shown in the terminal. In the app you can:
