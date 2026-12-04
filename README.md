@@ -4,7 +4,7 @@ A machine-learning system that analyses network-flow records and classifies them
 
 > B.Tech CSE project, College of Smart Computing, COER University, Roorkee (September 2026)
 
-**Live demo:** [https://network-traffic-classifier-ffismxpbglsx8zqkseylpd.streamlit.app/]
+**Live demo:** https://network-traffic-classifier-ffismxpbglsx8zqkseylpd.streamlit.app/
 
 ---
 
