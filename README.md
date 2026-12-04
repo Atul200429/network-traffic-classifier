@@ -173,7 +173,7 @@ Open the local URL shown in the terminal. In the app you can:
 
 ## 14. Team
 
-- Atul Krishna
+- [Atul Krishna](https://github.com/Atul200429)
 - Pallav Pankaj
 - Rachit Roshan
 - Subham Kr. Sinha
